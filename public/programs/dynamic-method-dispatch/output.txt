@@ -1,0 +1,6 @@
+Calculating area:
+Area of circle = 78.53981633974483
+Calculating area:
+Area of rectangle = 50.0
+Calculating area:
+Area of triangle = 12.0

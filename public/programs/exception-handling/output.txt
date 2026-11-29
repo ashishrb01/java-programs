@@ -1,0 +1,11 @@
+Example 1 (B is not zero):
+Enter integer A: 10
+Enter integer B: 2
+Result of A/B = 5
+Exception: Array index is out of bounds.
+
+Example 2 (B is zero):
+Enter integer A: 10
+Enter integer B: 0
+Caught an exception: Division by zero is not allowed.
+Exception: Array index is out of bounds.

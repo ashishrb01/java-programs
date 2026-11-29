@@ -1,0 +1,20 @@
+Example 1:
+Enter value of a: 1
+Enter value of b: -5
+Enter value of c: 6
+The equation has two distinct real roots.
+Root 1 = 3.0
+Root 2 = 2.0
+
+Example 2 (repeated root):
+Enter value of a: 1
+Enter value of b: 2
+Enter value of c: 1
+The equation has one repeated real root.
+Root = -1.0
+
+Example 3 (no real roots):
+Enter value of a: 1
+Enter value of b: 1
+Enter value of c: 1
+The equation has no real roots (roots are complex).

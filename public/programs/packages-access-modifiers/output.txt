@@ -1,0 +1,22 @@
+Class A:
+Private: 10
+Public: 20
+Protected: 30
+Default: 40
+
+Class B (same package, subclass):
+Public: 20
+Protected: 30
+Default: 40
+
+Class C (same package, non-subclass):
+Public: 20
+Protected: 30
+Default: 40
+
+Class D (different package, subclass):
+Public: 20
+Protected: 30
+
+Class E (different package, non-subclass):
+Public: 20

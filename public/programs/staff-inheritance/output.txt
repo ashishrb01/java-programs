@@ -1,0 +1,43 @@
+Enter Teaching Staff Details:
+Enter Staff ID: 101
+Enter Name: Anil
+Enter Phone: 9876500001
+Enter Salary: 45000
+Enter Domain: Java
+Enter Publications: 5
+
+Enter Technical Staff Details:
+Enter Staff ID: 102
+Enter Name: Bina
+Enter Phone: 9876500002
+Enter Salary: 35000
+Enter Skills: Networking
+
+Enter Contract Staff Details:
+Enter Staff ID: 103
+Enter Name: Charan
+Enter Phone: 9876500003
+Enter Salary: 25000
+Enter Contract Period (months): 12
+
+TEACHING STAFF
+Staff ID: 101
+Name: Anil
+Phone: 9876500001
+Salary: 45000.0
+Domain: Java
+Publications: 5
+
+TECHNICAL STAFF
+Staff ID: 102
+Name: Bina
+Phone: 9876500002
+Salary: 35000.0
+Skills: Networking
+
+CONTRACT STAFF
+Staff ID: 103
+Name: Charan
+Phone: 9876500003
+Salary: 25000.0
+Contract Period: 12 months

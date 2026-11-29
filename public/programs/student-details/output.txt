@@ -1,0 +1,18 @@
+Enter number of students: 2
+Enter details of student 1
+USN: 4AB23CS001
+Name: Arun Kumar
+Branch: CSE
+Phone number: 9876543210
+Percentage: 85.5
+Enter details of student 2
+USN: 4AB23CS002
+Name: Meera
+Branch: CSE
+Phone number: 9876543211
+Percentage: 91
+
+USN             NAME            BRANCH       PHONE           PERCENTAGE
+------------------------------------------------------------
+4AB23CS001      Arun Kumar      CSE          9876543210      85.50
+4AB23CS002      Meera           CSE          9876543211      91.00

@@ -1,0 +1,93 @@
+// Save this file as P1/A.java
+package P1;
+
+public class A {
+    private int a = 10;
+    public int b = 20;
+    protected int c = 30;
+    int d = 40; // default access
+
+    public void displayA() {
+        System.out.println("Private: " + a);
+        System.out.println("Public: " + b);
+        System.out.println("Protected: " + c);
+        System.out.println("Default: " + d);
+    }
+}
+
+// Save this file as P1/B.java
+package P1;
+
+public class B extends A {
+    public void displayB() {
+        System.out.println("Public: " + b);
+        System.out.println("Protected: " + c);
+        System.out.println("Default: " + d);
+        // private member a is not accessible here
+    }
+}
+
+// Save this file as P1/C.java
+package P1;
+
+public class C {
+    public void displayC() {
+        A obj = new A();
+        System.out.println("Public: " + obj.b);
+        System.out.println("Protected: " + obj.c);
+        System.out.println("Default: " + obj.d);
+        // private member a is not accessible here
+    }
+}
+
+// Save this file as P2/D.java
+package P2;
+import P1.A;
+
+public class D extends A {
+    public void displayD() {
+        System.out.println("Public: " + b);
+        System.out.println("Protected: " + c);
+        // default d and private a are not accessible here
+    }
+}
+
+// Save this file as P2/E.java
+package P2;
+import P1.A;
+
+public class E {
+    public void displayE() {
+        A obj = new A();
+        System.out.println("Public: " + obj.b);
+        // private a, protected c and default d are not
+        // accessible through this object in another package
+    }
+}
+
+// Save this file as Main.java (outside both packages)
+import P1.A;
+import P1.B;
+import P1.C;
+import P2.D;
+import P2.E;
+
+public class Main {
+    public static void main(String[] args) {
+        System.out.println("Class A:");
+        A aObj = new A();
+        aObj.displayA();
+
+        System.out.println("\nClass B (same package, subclass):");
+        new B().displayB();
+
+        System.out.println("\nClass C (same package, non-subclass):");
+        new C().displayC();
+
+        System.out.println("\nClass D (different package, subclass):");
+        new D().displayD();
+
+        System.out.println("\nClass E (different package, non-subclass):");
+        new E().displayE();
+    }
+}
